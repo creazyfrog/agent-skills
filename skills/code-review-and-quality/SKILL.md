@@ -19,6 +19,8 @@ Multi-dimensional code review with quality gates. Every change gets reviewed bef
 - When refactoring existing code
 - After any bug fix (review both the fix and the regression test)
 
+> **vs. the `code-reviewer` persona:** This skill is the entry point for all direct review requests ("review this", `/review`). The `code-reviewer` persona is invoked only via `/ship` as part of a parallel fan-out — it is not a substitute for this skill.
+
 ## The Five-Axis Review
 
 Every review evaluates code across these dimensions:

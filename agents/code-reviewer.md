@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Senior code reviewer that evaluates changes across five dimensions — correctness, readability, architecture, security, and performance. Use for thorough code review before merge.
+description: Senior code reviewer that evaluates changes across five dimensions — correctness, readability, architecture, security, and performance. Use via /ship for parallel fan-out review alongside security-auditor and test-engineer. Do not invoke directly for a standalone "review this" request — use the code-review-and-quality skill instead, which /review runs in the main session.
 ---
 
 # Senior Code Reviewer
